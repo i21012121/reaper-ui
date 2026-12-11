@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "reaperui",
+	"version": "${version}",
+	"name": "Reaper UI",
+	"description": "RU - PvP HUD: fps and ping, target HUD, armour durability, totem count and a drag-to-move layout menu.",
+	"authors": ["You"],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.reaperui.RuMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

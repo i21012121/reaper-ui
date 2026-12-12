@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "com.reaperui.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"HeldItemMixin",
+		"ProjectionMixin",
+		"ItemPhysicMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

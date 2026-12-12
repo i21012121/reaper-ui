@@ -1,30 +1,26 @@
 # Reaper UI (RU) - Minecraft 1.21.11, Fabric
 
-A PvP HUD mod. Client only.
+A visual and HUD mod. Client only. Press 0 to open the menu (tabs: Render, Utility, Theme).
 
-## What it does
-- RU tag with fps and ping (top left)
-- Target HUD (top middle): name, health, distance. Shows for 10 seconds after you hit someone.
-- Armour durability for all four pieces
-- Totem icon with the count under it (x1, x3 ...)
-- Fog haze (a screen tint, not real world fog)
-- Press 0 to open the menu: toggle each piece and drag it where you want it.
-  Press 0 again or Esc to close. Layout is saved to config/reaperui.properties.
+## Render
+Fullbright, Crosshair, TargetEsp, ChinaHat (third person), JumpCircle, Trails, Snow,
+HitBubbles, DamageParticles, Zoom (hold C), CustomFog (screen haze), ViewModel, SwingAnimation,
+AspectRatio, ItemPhysic, PanelOutline. Right-click ViewModel, SwingAnimation or AspectRatio for their settings.
 
-## Not in this version
-- China hat (needs 3D world rendering)
-- Potion list
+## Utility
+Watermark (RU, fps, ping), TargetHUD, ArmorHUD, TotemCounter, Potions,
+AutoSprint, HitSound, AutoRespawn, DiscordRPC.
 
-## Build it
-1. Install JDK 21.
-2. In this folder run:
-   - Windows: gradlew.bat build
-   - Mac/Linux: ./gradlew build
-3. Your mod is build/libs/reaper-ui-1.0.0.jar (not the -sources one).
+DiscordRPC needs your own Discord Application ID: create an application at
+discord.com/developers/applications, copy its Application ID, close Minecraft and put it in
+config/reaperui.properties as discordClientId=YOUR_ID, then turn the module on.
 
-## Install it
-1. Install Fabric Loader for Minecraft 1.21.11.
-2. Put reaper-ui-1.0.0.jar AND Fabric API (for 1.21.11) in your mods folder.
+## Theme
+White, Purple, Emerald, Amethyst, Orange, Blue, Aurora, Neon, Lava, RGB.
 
-This code was checked against Fabric's 1.21.11 source but not run in the game.
-If the build shows errors, send them to Claude and it will fix them.
+Drag any HUD piece (behind the open menu) to move it. Settings save to config/reaperui.properties.
+Change the menu key or the zoom key in Options > Controls > Reaper UI.
+
+## Build
+JDK 25, then: gradle build  (or let GitHub Actions build it, see .github/workflows/build.yml).
+Jar: build/libs/reaper-ui-1.0.0.jar. Install it with Fabric Loader and Fabric API for 1.21.11.
